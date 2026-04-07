@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nehmat Gereige – Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Aclonica&family=Nunito:wght@400;500;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              aclonica: ['Aclonica', 'serif'],
+              nunito: ['Nunito', 'sans-serif'],
+            },
+            colors: {
+              primary: '#05d6e9',
+              'brand-gray': '#686464',
+              'brand-dark': '#25282B',
+            },
+          },
+        },
+      }
+    </script>
+    <style>
+      body { background-color: #eef9fa; }
+
+      @keyframes nudge-down {
+        0%   { transform: translateY(0px);  opacity: 0.75; }
+        50%  { transform: translateY(12px); opacity: 1;    }
+        100% { transform: translateY(0px);  opacity: 0.75; }
+      }
+
+      .scroll-arrow {
+        animation: nudge-down 1.8s ease-in-out infinite;
+        display: block;
+      }
+    </style>
+  </head>
+  <body class="font-nunito text-brand-dark">
+
+    <!-- ═══════════════════════════════ HEADER ═══════════════════════════════ -->
+    <header class="bg-black h-[88px] flex items-center justify-between px-12 sticky top-0 z-50">
+      <img
+        src="assets/images/avatar.png"
+        alt="Nehmat Gereige"
+        class="h-14 w-14 rounded-full object-cover"
+      />
+      <nav class="flex items-center gap-10">
+        <a href="#about"        class="font-aclonica text-[20px] leading-6 text-white hover:text-primary transition-colors duration-200">About</a>
+        <a href="#projects"     class="font-aclonica text-[20px] leading-6 text-white hover:text-primary transition-colors duration-200">Projects</a>
+        <a href="#testimonials" class="font-aclonica text-[20px] leading-6 text-white hover:text-primary transition-colors duration-200">Testimonials</a>
+        <a href="#contact"      class="font-aclonica text-[20px] leading-6 text-white hover:text-primary transition-colors duration-200">Contact</a>
+      </nav>
+    </header>
+
+    <!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
+    <section class="max-w-[1280px] mx-auto px-12 pt-20 pb-12 flex items-center justify-between gap-16">
+      <!-- Left: Text -->
+      <div class="flex flex-col gap-8 max-w-[560px]">
+        <h1 class="font-aclonica text-[48px] leading-[60px] text-brand-dark">
+          Nehmat Gereige
+        </h1>
+        <p class="font-nunito text-[18px] leading-[22px] text-brand-gray">
+          Product Design Leader &amp; Design Instructor, with 11 years of experience in SAAS products, Design Systems &amp; Mobile Applications.
+        </p>
+        <div class="flex items-center gap-4">
+          <a
+            href="https://drive.google.com/file/d/1p9FQKzCaMmQaJRl5lKKdqbJISui3EEQ-/view?usp=sharing"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center h-10 px-6 bg-primary rounded-[10px] font-nunito font-bold text-[18px] leading-[22px] text-black hover:opacity-90 transition-opacity duration-200"
+          >
+            Download Resume
+          </a>
+          <a
+            href="https://www.youtube.com/nehmatgereige"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="inline-flex items-center justify-center h-10 px-6 border-2 border-black rounded-[10px] font-nunito font-bold text-[18px] leading-[22px] text-black hover:bg-black hover:text-white transition-colors duration-200"
+          >
+            Visit YouTube Channel
+          </a>
+        </div>
+      </div>
+      <!-- Right: Hero Image -->
+      <div class="flex-shrink-0">
+        <img
+          src="assets/images/hero.png"
+          alt="Nehmat Gereige"
+          class="w-[560px] object-contain"
+        />
+      </div>
+    </section>
+
+    <!-- Arrow Decoration -->
+    <div class="max-w-[1280px] mx-auto px-12 flex justify-center py-6">
+      <svg class="scroll-arrow" width="77" height="103" viewBox="0 0 154 205" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Scroll down">
+        <path d="M51.8077 6.04037C53.2107 4.71068 53.2702 2.49539 51.9405 1.0924C50.6108 -0.3106 48.3955 -0.370025 46.9925 0.959666L51.8077 6.04037ZM110.908 79.6247L114.401 79.4046L114.401 79.3981L110.908 79.6247ZM66.2124 124.996L69.7055 124.776L69.7055 124.775L66.2124 124.996ZM144.126 124.836L146.825 122.607L146.823 122.605L144.126 124.836ZM132.996 204.855L153.461 170.005L113.047 169.707L132.996 204.855ZM46.9925 0.959666C36.9861 10.4432 19.8933 32.7918 9.34701 55.1782C4.07952 66.3594 0.278396 77.8921 0.0144007 88.0283C-0.253823 98.3268 3.17042 107.593 12.711 113.059L16.1909 106.986C9.52005 103.164 6.7893 96.7621 7.01203 88.2106C7.23898 79.4967 10.5747 68.9972 15.6795 58.1614C25.8777 36.5138 42.471 14.8893 51.8077 6.04037L46.9925 0.959666ZM12.711 113.059C21.6778 118.197 32.6226 119.362 43.6485 118.282C54.7074 117.198 66.1678 113.827 76.471 109.523C86.7751 105.218 96.0774 99.9151 102.818 94.8514C106.178 92.3271 109.004 89.7853 111.004 87.3759C112.854 85.1461 114.586 82.3376 114.401 79.4046L107.415 79.8448C107.412 79.8027 107.433 80.0417 107.146 80.6445C106.867 81.2295 106.379 81.9876 105.617 82.9056C104.092 84.7439 101.727 86.9151 98.613 89.2548C92.4045 93.9191 83.6245 98.948 73.7727 103.064C63.9199 107.18 53.1506 110.317 42.9659 111.315C32.7483 112.316 23.4356 111.136 16.1909 106.986L12.711 113.059ZM114.401 79.3981C114.209 76.4488 112.786 73.9278 110.011 72.7304C107.611 71.6946 104.832 71.9464 102.348 72.5971C97.265 73.9289 91.0678 77.5582 85.2213 82.4378C73.6261 92.1155 61.6462 108.247 62.7194 125.217L69.7055 124.775C68.8443 111.158 78.7177 96.9836 89.7067 87.812C95.1522 83.267 100.43 80.3359 104.122 79.3686C106.026 78.8697 106.959 79.0373 107.237 79.1573C107.285 79.1779 107.294 79.1888 107.284 79.1803C107.272 79.1707 107.266 79.1615 107.269 79.1658C107.273 79.172 107.383 79.3453 107.415 79.8513L114.401 79.3981ZM62.7194 125.216C62.9984 129.645 64.41 133.256 67.2333 135.706C70.0013 138.108 73.5721 138.906 77.1505 138.946C84.1465 139.022 93.0791 136.182 101.673 133.216C110.571 130.144 119.361 126.837 126.891 125.302C130.633 124.54 133.79 124.279 136.299 124.607C138.746 124.927 140.357 125.771 141.43 127.067L146.823 122.605C144.322 119.582 140.877 118.146 137.207 117.666C133.597 117.194 129.575 117.611 125.493 118.443C117.375 120.098 107.941 123.647 99.3887 126.599C90.5318 129.656 82.7871 132.007 77.2274 131.946C74.528 131.916 72.8514 131.313 71.821 130.419C70.846 129.573 69.9082 127.994 69.7055 124.776L62.7194 125.216ZM141.428 127.065C142.61 128.496 143.172 130.437 143.006 133.266C142.837 136.157 141.923 139.645 140.48 143.768C139.04 147.882 137.193 152.311 135.261 157.17C133.352 161.971 131.398 167.104 129.867 172.38L136.59 174.331C138.023 169.391 139.874 164.514 141.765 159.756C143.634 155.057 145.582 150.378 147.087 146.08C148.588 141.79 149.767 137.561 149.994 133.675C150.225 129.726 149.486 125.829 146.825 122.607L141.428 127.065Z" fill="#05D6E9"/>
+      </svg>
+    </div>
+
+    <!-- ═══════════════════════════════ ABOUT ME ═══════════════════════════════ -->
+    <section id="about" class="max-w-[1280px] mx-auto px-12 py-20">
+      <h2 class="font-aclonica text-[48px] leading-[60px] text-brand-dark mb-14">About Me</h2>
+
+      <div class="flex gap-16 items-start">
+        <!-- Left: Photo Grid -->
+        <div class="grid grid-cols-2 gap-4 flex-shrink-0 w-[440px]">
+          <img src="assets/images/team.png"       alt="Team"       class="w-full h-52 object-cover rounded-2xl" />
+          <img src="assets/images/guitar.png"     alt="Guitar"     class="w-full h-52 object-cover rounded-2xl" />
+          <img src="assets/images/gardening.png"  alt="Gardening"  class="w-full h-52 object-cover rounded-2xl" />
+          <img src="assets/images/children.png"   alt="Children"   class="w-full h-52 object-cover rounded-2xl" />
+        </div>
+
+        <!-- Right: Text Blocks -->
+        <div class="flex flex-col gap-6 flex-1">
+          <!-- Core Values -->
+          <div>
+            <span class="font-nunito font-bold text-[18px] leading-[22px] text-brand-dark">Core values: </span>
+            <span class="font-nunito text-[18px] leading-[22px] text-brand-gray">People First is my core value. I strive to be an advocate for Human Beings in a world focused on Business, Profit &amp; Technology.</span>
+          </div>
+
+          <!-- Secret Sauce -->
+          <div>
+            <p class="font-nunito font-bold text-[18px] leading-[22px] text-brand-dark mb-2">Secret Sauce:</p>
+            <p class="font-nunito text-[18px] leading-[22px] text-brand-gray mb-2">As a Design Leader, I create vision, processes and strategy to lead design teams to deliver efficient, engaging and intuitive products that users love.</p>
+            <p class="font-nunito text-[18px] leading-[22px] text-brand-gray">I prioritize my teams' well-being so we can joyfully deliver quality work and meet our timelines. A balance of genuine care and efficient processes is my secret sauce as a leader.</p>
+          </div>
+
+          <!-- Super Powers -->
+          <div>
+            <p class="font-nunito font-bold text-[18px] leading-[22px] text-brand-dark mb-2">Super Powers:</p>
+            <ul class="font-nunito text-[18px] leading-[22px] text-brand-gray list-disc list-inside flex flex-col gap-1">
+              <li>Abundance of Empathy &amp; Creative Passion</li>
+              <li>Being constantly aware of the big picture while paying attention to fine details</li>
+              <li>Adaptability to change in technology, design tools &amp; the world as a whole. When life gives me lemons, I make a tasty lemonade :)</li>
+              <li>Ability to simplify complex problems into digestible, actionable tasks.</li>
+            </ul>
+          </div>
+
+          <!-- Ikigai -->
+          <div>
+            <span class="font-nunito font-bold text-[18px] leading-[22px] text-brand-dark">Ikigai (Life purpose): </span>
+            <span class="font-nunito text-[18px] leading-[22px] text-brand-gray">Teaching &amp; mentoring is my ikigai. I am a Design instructor at Algonquin College, Ottawa and that recently inspired me to develop the gift and joy I find in teaching into a Youtube channel to make design knowledge Open Source to everyone seeking it.</span>
+          </div>
+
+          <!-- Hobbies -->
+          <div>
+            <span class="font-nunito font-bold text-[18px] leading-[22px] text-brand-dark">Many hobbies: </span>
+            <span class="font-nunito text-[18px] leading-[22px] text-brand-gray">I find great peace and joy on white sandy beaches, in Yoga and meditation, cuddling my children, singing and playing my guitar, painting and gardening.</span>
+          </div>
+
+          <!-- Most Important Quality -->
+          <div>
+            <span class="font-nunito font-bold text-[18px] leading-[22px] text-brand-dark">Most important quality: </span>
+            <span class="font-nunito text-[18px] leading-[22px] text-brand-gray">I pour my heart and soul into whatever I choose to do!</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ PROJECTS ═══════════════════════════════ -->
+    <section id="projects" class="max-w-[1280px] mx-auto px-12 py-20">
+      <h2 class="font-aclonica text-[48px] leading-[60px] text-brand-dark mb-14">Projects</h2>
+
+      <div class="flex flex-col gap-10">
+
+        <!-- Project Card 1: Figma for Beginners -->
+        <article class="flex rounded-3xl overflow-hidden shadow-lg bg-white min-h-[340px]">
+          <div class="flex flex-col justify-center gap-6 p-12 flex-1">
+            <h3 class="font-aclonica text-[40px] leading-[60px] text-brand-dark">Figma for Beginners</h3>
+            <p class="font-nunito text-[18px] leading-[22px] text-brand-gray max-w-[480px]">
+              A complete mentorship series teaching Figma from basics to super advanced prototyping logic. From icon creation to every design detail in every tutorial, watch me teach and design. Thousands of Students benefited from my tutorials saying: "I simplified the most complex of problems".
+            </p>
+            <div>
+              <a href="#" class="inline-flex items-center justify-center h-10 px-6 bg-primary rounded-[10px] font-nunito font-bold text-[18px] leading-[22px] text-black hover:opacity-90 transition-opacity duration-200">
+                View Project
+              </a>
+            </div>
+          </div>
+          <div class="w-[480px] flex-shrink-0">
+            <img src="assets/images/ios-app.png" alt="Figma for Beginners" class="w-full h-full object-cover" />
+          </div>
+        </article>
+
+        <!-- Project Card 2: License Management -->
+        <article class="flex rounded-3xl overflow-hidden shadow-lg bg-white min-h-[340px]">
+          <div class="flex flex-col justify-center gap-6 p-12 flex-1">
+            <h3 class="font-aclonica text-[40px] leading-[60px] text-brand-dark">License Management</h3>
+            <p class="font-nunito text-[18px] leading-[22px] text-brand-gray max-w-[480px]">
+              Quest on Demand is a SAAS application used by Microsoft 365 Admins in different companies. This complete module was designed to show admins the full picture of their license environment and optimize their work processes.
+            </p>
+            <div>
+              <a href="#" class="inline-flex items-center justify-center h-10 px-6 bg-primary rounded-[10px] font-nunito font-bold text-[18px] leading-[22px] text-black hover:opacity-90 transition-opacity duration-200">
+                View Project
+              </a>
+            </div>
+          </div>
+          <div class="w-[480px] flex-shrink-0">
+            <img src="assets/images/license-management.png" alt="License Management" class="w-full h-full object-cover" />
+          </div>
+        </article>
+
+        <!-- Project Card 3: Design Systems -->
+        <article class="flex rounded-3xl overflow-hidden shadow-lg bg-white min-h-[340px]">
+          <div class="flex flex-col justify-center gap-6 p-12 flex-1">
+            <h3 class="font-aclonica text-[40px] leading-[60px] text-brand-dark">Design Systems</h3>
+            <p class="font-nunito text-[18px] leading-[22px] text-brand-gray max-w-[480px]">
+              Building scalable, cohesive design systems that bridge the gap between design and engineering—enabling teams to move faster with consistency and confidence across every product touchpoint.
+            </p>
+            <div>
+              <a href="#" class="inline-flex items-center justify-center h-10 px-6 bg-primary rounded-[10px] font-nunito font-bold text-[18px] leading-[22px] text-black hover:opacity-90 transition-opacity duration-200">
+                View Project
+              </a>
+            </div>
+          </div>
+          <div class="w-[480px] flex-shrink-0">
+            <img src="assets/images/design-system.png" alt="Design Systems" class="w-full h-full object-cover" />
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ TESTIMONIALS ═══════════════════════════════ -->
+    <section id="testimonials" class="max-w-[1280px] mx-auto px-12 py-20">
+      <h2 class="font-aclonica text-[48px] leading-[60px] text-brand-dark mb-14">Testimonials</h2>
+
+      <div class="grid grid-cols-3 gap-8">
+
+        <!-- Testimonial 1: Leah Theil -->
+        <article class="flex flex-col items-center gap-6 p-8 rounded-2xl border-2 border-primary bg-white shadow-lg">
+          <div class="w-24 h-24 rounded-full overflow-hidden flex-shrink-0 border-4 border-primary">
+            <img src="assets/images/leah-mask.png" alt="Leah Theil" class="w-full h-full object-cover" />
+          </div>
+          <div class="flex flex-col gap-3 text-center">
+            <p class="font-nunito font-bold text-[16px] leading-6 text-brand-dark">Leah Theil — Director Product Management</p>
+            <p class="font-nunito text-[14px] leading-[22px] text-brand-gray">
+              "I had the honor and privilege of working with Nehmat at Quest Software. First as a coworker and then as her manager. Nehmat has the unique ability to energize and empower those around her. Her skill is unmatched. She is easy to work with and is a natural leader. Much of the work that we do at Quest is highly technical and very complex. She is able to easily break down and simplify complex requirements into thoughtful, functional user experiences."
+            </p>
+          </div>
+        </article>
+
+        <!-- Testimonial 2: Rajat Kumar -->
+        <article class="flex flex-col items-center gap-6 p-8 rounded-2xl border-2 border-primary bg-white shadow-lg">
+          <div class="w-24 h-24 rounded-full overflow-hidden flex-shrink-0 border-4 border-primary">
+            <img src="assets/images/rajat.png" alt="Rajat Kumar" class="w-full h-full object-cover" />
+          </div>
+          <div class="flex flex-col gap-3 text-center">
+            <p class="font-nunito font-bold text-[16px] leading-6 text-brand-dark">Rajat Kumar — Product Designer</p>
+            <p class="font-nunito text-[14px] leading-[22px] text-brand-gray">
+              "Nehmat is an exceptional mentor whose attention to detail is truly impressive. She has a remarkable ability to oversee even the smallest aspects of a project, and her keen observation skills are highly appreciable. Under her guidance, I was able to transform the direction of my portfolio and resume, resulting in a significant increase in visibility and prominence among a crowded field of portfolios. I am truly grateful for her guidance and support."
+            </p>
+          </div>
+        </article>
+
+        <!-- Testimonial 3: Steve Haskins -->
+        <article class="flex flex-col items-center gap-6 p-8 rounded-2xl border-2 border-primary bg-white shadow-lg">
+          <div class="w-24 h-24 rounded-full overflow-hidden flex-shrink-0 border-4 border-primary">
+            <img src="assets/images/leah2.png" alt="Steve Haskins" class="w-full h-full object-cover" />
+          </div>
+          <div class="flex flex-col gap-3 text-center">
+            <p class="font-nunito font-bold text-[16px] leading-6 text-brand-dark">Steve Haskins — Senior Front End Engineer</p>
+            <p class="font-nunito text-[14px] leading-[22px] text-brand-gray">
+              "Collaborating with Nehmat on the design for this app was a great experience. She is very easy to work with as I found she is always willing to listen to input, and never shy to voice her opinions on matters she feels strongly about. She is very good at observing the UI/UX interface guidelines set for both iOS and Android, as well as knowing the appropriate moments for unique customization or innovation."
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════ CONTACT ═══════════════════════════════ -->
+    <section id="contact" class="max-w-[1280px] mx-auto px-12 py-20 flex flex-col items-center gap-10">
+      <h2 class="font-aclonica text-[48px] leading-[60px] text-brand-dark">Contact me</h2>
+      <a
+        href="mailto:nehmat.gereige@gmail.com"
+        class="inline-flex items-center justify-center h-10 px-8 bg-primary rounded-[10px] font-nunito font-bold text-[18px] leading-[22px] text-black hover:opacity-90 transition-opacity duration-200"
+      >
+        nehmat.gereige@gmail.com
+      </a>
+    </section>
+
+    <!-- ═══════════════════════════════ FOOTER ═══════════════════════════════ -->
+    <footer class="bg-black py-12 px-12">
+      <div class="max-w-[1280px] mx-auto flex flex-col items-center gap-8">
+
+        <!-- Avatar + Name -->
+        <div class="flex items-center gap-4">
+          <img
+            src="assets/images/avatar.png"
+            alt="Nehmat Gereige"
+            class="h-16 w-16 rounded-full object-cover"
+          />
+          <span class="font-aclonica text-[20px] leading-6 text-white">Nehmat Gereige</span>
+        </div>
+
+        <!-- Download Resume -->
+        <a
+          href="https://drive.google.com/file/d/1p9FQKzCaMmQaJRl5lKKdqbJISui3EEQ-/view?usp=sharing"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center justify-center h-10 px-6 bg-primary rounded-[10px] font-nunito font-bold text-[18px] leading-[22px] text-black hover:opacity-90 transition-opacity duration-200"
+        >
+          Download Resume
+        </a>
+
+        <!-- Social Icons -->
+        <div class="flex items-center gap-6">
+          <!-- YouTube -->
+          <a href="#" aria-label="YouTube" class="flex items-center justify-center w-10 h-10 hover:opacity-80 transition-opacity">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 45" width="40" height="28">
+              <path d="M62.5865 7.01875C62.2195 5.66214 61.5034 4.42536 60.5096 3.43157C59.5159 2.43778 58.2791 1.72165 56.9226 1.3545C51.9561 0 31.9675 0 31.9675 0C31.9675 0 11.978 0.0409999 7.01155 1.3955C5.65492 1.76267 4.41816 2.47884 3.42441 3.47268C2.43066 4.46651 1.7146 5.70334 1.34755 7.06C-0.154702 15.8845 -0.737452 29.331 1.3888 37.8025C1.75589 39.1591 2.47196 40.3959 3.46571 41.3897C4.45946 42.3835 5.6962 43.0996 7.0528 43.4668C12.0193 44.8213 32.0083 44.8213 32.0083 44.8213C32.0083 44.8213 51.997 44.8213 56.9633 43.4668C58.3199 43.0996 59.5567 42.3835 60.5505 41.3897C61.5443 40.3959 62.2604 39.1591 62.6275 37.8025C64.212 28.9655 64.7003 15.5273 62.5865 7.01875Z" fill="#FF0000"/>
+              <g transform="translate(23.7, 12.9)">
+                <path d="M0 19.209L16.582 9.6045L0 0V19.209Z" fill="white"/>
+              </g>
+            </svg>
+          </a>
+
+          <!-- LinkedIn -->
+          <a href="#" aria-label="LinkedIn" class="flex items-center justify-center w-10 h-10 hover:opacity-80 transition-opacity">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 61 61" width="36" height="36">
+              <path d="M56.5 0.000231H4.5C3.32016 -0.0117764 2.18373 0.444753 1.34009 1.26965C0.496454 2.09454 0.0145056 3.22041 0 4.40023V56.6102C0.0171289 57.7883 0.500231 58.9116 1.34359 59.7344C2.18694 60.5571 3.32187 61.0123 4.5 61.0002H56.5C57.6799 61.0096 58.8156 60.5515 59.6588 59.7261C60.502 58.9007 60.9842 57.7751 61 56.5952V4.38523C60.979 3.20887 60.4945 2.08837 59.6518 1.26726C58.8092 0.446154 57.6765 -0.00917982 56.5 0.000231Z" fill="#0076B2"/>
+              <g transform="translate(8.655, 8.683)">
+                <path d="M0 14.5H9.775V43.635H0.720002V14.5ZM5.25 0C6.28857 4.71005e-07 7.3038 0.308034 8.16726 0.885133C9.03073 1.46223 9.70363 2.28246 10.1008 3.24207C10.4981 4.20167 10.6017 5.25753 10.3988 6.27606C10.1958 7.2946 9.69527 8.23005 8.96054 8.96408C8.22581 9.69811 7.28989 10.1977 6.27116 10.3997C5.25243 10.6017 4.19667 10.4971 3.23745 10.0989C2.27822 9.7008 1.45863 9.02712 0.882355 8.16311C0.306079 7.29909 -0.000986727 6.28356 2.38205e-06 5.245C0.00132764 3.85348 0.555035 2.51941 1.53946 1.53592C2.52388 0.552436 3.85848 -6.31075e-07 5.25 0ZM15.455 14.5H24.135V18.5H24.255C25.465 16.21 28.415 13.795 32.82 13.795C41.99 13.775 43.69 19.81 43.69 27.635V43.635H34.635V29.46C34.635 26.085 34.575 21.74 29.93 21.74C25.285 21.74 24.495 25.42 24.495 29.24V43.635H15.455V14.5Z" fill="white"/>
+              </g>
+            </svg>
+          </a>
+
+          <!-- GitHub -->
+          <a href="#" aria-label="GitHub" class="flex items-center justify-center w-10 h-10 hover:opacity-80 transition-opacity">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 53.3333 52.0413" width="34" height="34">
+              <path d="M26.6667 0C23.1647 0 19.6971 0.689754 16.4618 2.02988C13.2264 3.37 10.2867 5.33426 7.81049 7.81049C2.80952 12.8115 0 19.5942 0 26.6667C0 38.4533 7.65333 48.4533 18.24 52C19.5733 52.2133 20 51.3867 20 50.6667V46.16C12.6133 47.76 11.04 42.5867 11.04 42.5867C9.81333 39.4933 8.08 38.6667 8.08 38.6667C5.65333 37.0133 8.26667 37.0667 8.26667 37.0667C10.9333 37.2533 12.3467 39.8133 12.3467 39.8133C14.6667 43.8667 18.5867 42.6667 20.1067 42.0267C20.3467 40.2933 21.04 39.12 21.7867 38.4533C15.8667 37.7867 9.65333 35.4933 9.65333 25.3333C9.65333 22.3733 10.6667 20 12.4 18.1067C12.1333 17.44 11.2 14.6667 12.6667 11.0667C12.6667 11.0667 14.9067 10.3467 20 13.7867C22.1067 13.2 24.4 12.9067 26.6667 12.9067C28.9333 12.9067 31.2267 13.2 33.3333 13.7867C38.4267 10.3467 40.6667 11.0667 40.6667 11.0667C42.1333 14.6667 41.2 17.44 40.9333 18.1067C42.6667 20 43.68 22.3733 43.68 25.3333C43.68 35.52 37.44 37.76 31.4933 38.4267C32.4533 39.2533 33.3333 40.88 33.3333 43.36V50.6667C33.3333 51.3867 33.76 52.24 35.12 52C45.7067 48.4267 53.3333 38.4533 53.3333 26.6667C53.3333 23.1648 52.6436 19.6971 51.3035 16.4618C49.9633 13.2264 47.9991 10.2867 45.5228 7.81049C43.0466 5.33426 40.1069 3.37 36.8716 2.02988C33.6362 0.689754 30.1686 0 26.6667 0Z" fill="white"/>
+            </svg>
+          </a>
+
+          <!-- ADPList -->
+          <a href="#" aria-label="ADPList" class="flex items-center justify-center w-10 h-10 hover:opacity-80 transition-opacity">
+            <img src="assets/images/adplist.png" alt="ADPList" class="w-8 h-8 object-contain" />
+          </a>
+        </div>
+
+        <!-- Copyright -->
+        <p class="font-nunito text-[16px] leading-6 text-[#686464]">@ Copyright Nehmat Gereige 2025</p>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
